@@ -1,0 +1,17 @@
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home3/parimala/public_html/
+    - /bin/cp -R assets $DEPLOYPATH
+    - /bin/cp -R includes $DEPLOYPATH
+    - /bin/cp about.php $DEPLOYPATH
+    - /bin/cp contact.php $DEPLOYPATH
+    - /bin/cp doctors.php $DEPLOYPATH
+    - /bin/cp facilities.php $DEPLOYPATH
+    - /bin/cp index.php $DEPLOYPATH
+    - /bin/cp insurance.php $DEPLOYPATH
+    - /bin/cp manifest.json $DEPLOYPATH
+    - /bin/cp README.md $DEPLOYPATH
+    - /bin/cp FUTURE_PLANS.md $DEPLOYPATH
+    - /bin/cp CHANGELOG.md $DEPLOYPATH
+    - /bin/cp service-worker.js $DEPLOYPATH
+    - /bin/cp services.php $DEPLOYPATH
