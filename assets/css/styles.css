@@ -561,6 +561,26 @@ h2 {
     font-weight: 750;
 }
 
+.footer-social {
+    margin-top: .9rem;
+}
+
+.footer-social a {
+    align-items: center;
+    color: rgba(255, 255, 255, .88);
+    display: inline-flex;
+    gap: .5rem;
+}
+
+.footer-social a:hover {
+    color: var(--white);
+}
+
+.footer-social i {
+    color: #1877f2;
+    font-size: 1.05rem;
+}
+
 .mobile-actions {
     display: none;
 }

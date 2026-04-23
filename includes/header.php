@@ -32,6 +32,9 @@ $activePage = $activePage ?? 'home';
         "url": "https://parimalahospital.in",
         "telephone": "+91-99860-15128",
         "email": "hospitalparimala@gmail.com",
+        "sameAs": [
+            "https://www.facebook.com/ParimalaHospitalBangalore/"
+        ],
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "2nd Cross Road, Bilekahalli, Bannerghatta Main Road",

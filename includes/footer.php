@@ -4,6 +4,12 @@
                 <div class="col-lg-8">
                     <strong>Parimala Hospital</strong>
                     <p>Multi-speciality hospital at Bilekahalli, Bannerghatta Main Road, Bengaluru.</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/ParimalaHospitalBangalore/" target="_blank" rel="noopener noreferrer" aria-label="Visit Parimala Hospital on Facebook">
+                            <i class="bi bi-facebook"></i>
+                            <span>Facebook page</span>
+                        </a>
+                    </div>
                 </div>
                 <div class="col-lg-4 text-lg-end">
                     <a href="contact.php">Book consultation</a>
