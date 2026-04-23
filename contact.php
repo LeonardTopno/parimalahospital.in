@@ -62,6 +62,18 @@ require __DIR__ . '/includes/header.php';
                     </form>
                 </div>
             </div>
+            <div class="map-card mt-5">
+                <div class="map-card-header">
+                    <p class="section-kicker mb-2">Visit us</p>
+                    <h2>Find Parimala Health Care Services on Google Maps</h2>
+                    <a class="btn btn-outline-primary btn-lg" href="https://maps.app.goo.gl/gAbK5QGxyx1J3Mxx6" target="_blank" rel="noopener noreferrer">
+                        <i class="bi bi-map"></i> Open directions
+                    </a>
+                </div>
+                <div class="map-embed" aria-label="Parimala Health Care Services location map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.1109976228704!2d77.6004344!3d12.900583600000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae15224425b24d%3A0xabf99078b546f74a!2sParimala%20Health%20Care%20Services!5e0!3m2!1sen!2sin!4v1776981101404!5m2!1sen!2sin" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                </div>
+            </div>
         </div>
     </section>
 </main>

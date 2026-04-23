@@ -66,7 +66,7 @@ $regularConsultants = [
     ['Dr. Shivaji Rao', 'Physician & Cardiologist'],
     ['Dr. Aparna', 'Consulting Obstetrician & Gynaecologist'],
     ['Dr. Yogita', 'Ayurvedic Consultant & Yoga Therapist'],
-    ['Dr. Rakesh John', 'Orthopedic Resident'],
+    ['Dr. Rakesh John', 'Consultant Orthopaedic Surgeon'],
     ['Dr. Varsha', 'Family Physician'],
 ];
 
