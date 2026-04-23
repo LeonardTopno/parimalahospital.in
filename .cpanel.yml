@@ -2,6 +2,7 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home3/parimala/public_html
+    - /bin/mkdir -p "${DEPLOYPATH}"
     - /bin/cp -R assets "${DEPLOYPATH}"
     - /bin/cp -R includes "${DEPLOYPATH}"
     - /bin/cp about.php "${DEPLOYPATH}"
@@ -14,5 +15,6 @@ deployment:
     - /bin/cp README.md "${DEPLOYPATH}"
     - /bin/cp FUTURE_PLANS.md "${DEPLOYPATH}"
     - /bin/cp CHANGELOG.md "${DEPLOYPATH}"
+    - /bin/cp DEPLOYMENT.md "${DEPLOYPATH}"
     - /bin/cp service-worker.js "${DEPLOYPATH}"
     - /bin/cp services.php "${DEPLOYPATH}"
